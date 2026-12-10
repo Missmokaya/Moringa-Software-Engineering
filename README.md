@@ -7,7 +7,7 @@ This repository documents my learning journey through course work, coding exersi
 During the learning, we will be using a umber of software, technologies, and tools.
 The tech stack will be
 ## Frontend
-	React, HTML, CSS, Javascript
+	 HTML, CSS, Javascript, my-os
 
 ## Backend
 	Python, Flask
